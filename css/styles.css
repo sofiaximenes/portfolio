@@ -13,9 +13,9 @@
 --main-color: #93AEBF;
 --main-text-color: #2F2F2F;
 --border-color: #591202;
---bio-bg-color: #BF7B54;
+--bio-bg-color: #e0e0e0;
 --bio-border-color: #8C2703;
---about-bg-color: #8C2703;
+--about-bg-color: #fff;
 }
 
 /* General */
@@ -32,12 +32,12 @@
 }
 
 #bio-container {
-  flex: 1 1 20%;
+  display: flex;
+  flex-direction: column;
   min-height: 100vh;
   background-color: var(--bio-bg-color);
   text-align: center;
-  padding: 30px 12px;
-  border-right: 5px solid var(--bio-border-color);
+  /*border-right: 5px solid var(--bio-border-color);*/
 }
 
 #about-container {
@@ -45,6 +45,10 @@
   min-height: 100vh;
   background-color: var(--about-bg-color);
   padding-left: 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 /* Bio Container */
@@ -78,8 +82,6 @@
   justify-content: center;
   list-style: none;
   border-bottom: 1px solid var(--main-text-color);
-  margin-bottom: 25px;
-  padding-bottom: 25px;
 }
 
 #social-container li {
@@ -93,8 +95,8 @@
 }
 
 #email-container {
-  display: flex;
-  justify-content: center;
+ margin-top: auto;
+ padding-bottom: 20px;
 }
 
 #email-container ion-icon,
@@ -106,6 +108,8 @@
   color: var(--main-text-color);
   text-decoration: none;
   max-width: 225px;
+  padding-bottom: 20px;
+  margin-top: auto;
 }
 
 #email-container ion-icon {
